@@ -1,0 +1,11 @@
+id,severity,status,found_in
+D1,critical,closed,testing
+D2,high,closed,testing
+D3,high,open,testing
+D4,medium,open,testing
+D5,low,open,testing
+D6,medium,closed,testing
+D7,low,closed,testing
+D8,high,closed,testing
+D9,medium,closed,testing
+D10,medium,closed,production
