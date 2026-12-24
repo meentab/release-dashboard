@@ -1,13 +1,15 @@
 import pandas as pd
 import streamlit as st
+from pathlib import Path
 
 from src.decision import decide
 from src.metrics import calculate
 from src.summary import summarize
 
 st.title("Release Readiness Dashboard")
-runs = pd.read_csv("data/test_runs.csv")
-defects = pd.read_csv("data/defects.csv")
+app_dir = Path(__file__).resolve().parent
+runs = pd.read_csv(app_dir / "data" / "test_runs.csv")
+defects = pd.read_csv(app_dir / "data" / "defects.csv")
 metrics = calculate(runs, defects)
 decision, failed = decide(metrics)
 
